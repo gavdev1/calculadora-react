@@ -1,0 +1,11 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`Test in Options components should match with snapshot 1`] = `
+<div>
+  <button
+    class="p-4 font-bold text-4xl text-center rounded-2xl cursor-pointer col-span-[1] bg-white"
+  >
+    7
+  </button>
+</div>
+`;
